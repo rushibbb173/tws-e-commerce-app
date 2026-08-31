@@ -15,8 +15,8 @@ spec:
     spec:
       containers:
         - name: easyshop
-          image: easyshop-app:local
-          imagePullPolicy: Never
+          image: trainwithshubham/easyshop-app:1
+          imagePullPolicy: Always
           ports:
             - containerPort: 3000
           envFrom:
